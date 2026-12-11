@@ -12,15 +12,13 @@ const Hero: React.FC = () => {
           <h1 className="max-w-3xl text-4xl font-semibold leading-[1.02] tracking-[-0.06em] sm:text-5xl lg:text-[3.25rem]">
             I take products<br />
             from idea to<br />
-            <span className="text-[#587263]">production —</span>
-            <br />
-            building with Claude.
+            <span className="text-[#587263]">production with AI.</span>
           </h1>
           <p className="mt-4 text-sm font-medium text-[#35443c]">
             Bhargav Nath <span className="mx-2 text-[#a6aea6]">·</span> Solutions Engineer at Vantage Circle (enterprise HR tech)
           </p>
           <p className="mt-4 max-w-xl text-sm leading-6 text-[#35443c] sm:text-base sm:leading-6">
-            I use Claude across the whole product loop: framing the problem, writing the spec, prototyping in days, then shipping into real production codebases. Most recently I built a WhatsApp campaign module solo — from a Next.js prototype to a native Play/Scala module now running client campaigns.
+            I use AI throughout product development, from framing the problem and writing specs to building prototypes in days and shipping production code. I built the WhatsApp Campaign Manager solo, taking it from a Next.js prototype to a native Play/Scala module that now runs client campaigns.
           </p>
           <div className="mt-5 flex flex-wrap items-center gap-3">
             <a href="/case-study/whatsapp-campaign-manager" className="inline-flex items-center gap-3 bg-[#17221f] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#40594b]">
